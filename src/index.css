@@ -1,0 +1,22 @@
+body{
+  background: linear-gradient(135deg, #E3E8FF, #CFE9FF);
+}
+/* 80% del ancho máximo */
+.carrusel-wrap {
+  width: 80%;
+}
+
+
+/* Evita deformaciones */
+.carousel-img {
+  object-fit: cover;
+}
+
+/* Centrar flechas verticalmente en el carrusel */
+.carousel-control-prev,
+.carousel-control-next {
+  top: 50%;
+  transform: translateY(-20%);
+  bottom: unset;
+  height: auto;
+}
